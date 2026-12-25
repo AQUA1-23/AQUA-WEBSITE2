@@ -1,0 +1,10 @@
+{
+  "name": "aqua-website2-functions",
+  "description": "AQUA Website 2 secure verification API",
+  "engines": { "node": "20" },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.1.1"
+  }
+}

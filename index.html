@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071522">
+<title>AQUA | License Verification</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js" defer></script>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<header class="top"><a class="brand" href="#"><span class="mark"><i></i><i></i><i></i></span><span>AQUA<span class="dot">.</span><small>LICENSE SYSTEM</small></span></a><span class="secure"><b></b> SECURE VERIFICATION</span></header>
+<main class="wrap">
+  <div class="eyebrow"><span></span> LICENSE ACTIVATION CENTER</div>
+  <h1>Verify once.<br><em>Unlock access.</em></h1>
+  <p class="lead">Complete the secure verification process to request your AQUA license key.</p>
+  <section class="panel">
+    <div class="panel-head"><div class="shield"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div><div><small>SECURE CHECKPOINT</small><h2>Verification status</h2></div><span class="step">02</span></div>
+    <div class="steps">
+      <div class="step-row active"><span class="num">01</span><div><strong>Network verification</strong><small>Confirming your connection</small></div><span class="state" id="networkState">WAITING</span></div>
+      <div class="step-row"><span class="num">02</span><div><strong>Session verification</strong><small>Checking this activation session</small></div><span class="state" id="sessionState">LOCKED</span></div>
+      <div class="step-row"><span class="num">03</span><div><strong>License generation</strong><small>Requesting a unique license key</small></div><span class="state" id="licenseState">LOCKED</span></div>
+    </div>
+    <div class="notice"><span>i</span><p>Your IP address is checked by the secure server. Do not use a VPN or switch networks during verification.</p></div>
+    <button id="verifyBtn"><span>Start verification</span><b>→</b></button>
+    <p id="message" class="message" role="status" aria-live="polite">Ready when you are.</p>
+    <div class="keybox" id="keyBox" hidden><small>YOUR AQUA LICENSE KEY</small><strong id="keyValue">AQUA-XXX-XXX</strong><button id="copyBtn" class="copy">Copy key</button></div>
+    <div class="foot">Protected by AQUA License Management System</div>
+  </section>
+  <p class="support">If verification does not complete, return to the AQUA app and try again.</p>
+</main>
+<footer>© <span id="year"></span> AQUA LICENSE SYSTEM <span>END-TO-END ACTIVATION FLOW</span></footer>
+</body></html>
